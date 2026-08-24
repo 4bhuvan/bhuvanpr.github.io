@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,616 +6,1132 @@
 
 <title>Bhuvan PR | Electronics & Communication Engineer</title>
 
-<meta name="description" content="Bhuvan PR — Electronics & Communication Engineer focused on Python, Embedded Systems, IoT, BLE Mesh, Networking and Software.">
+<meta name="description"
+content="Bhuvan PR — Electronics & Communication Engineer focused on Python, Embedded Systems, IoT, BLE Mesh, Networking and Software.">
+
+<meta name="author" content="Bhuvan PR">
+
+<meta property="og:title" content="Bhuvan PR | Electronics & Communication Engineer">
+<meta property="og:description"
+content="Python • Embedded Systems • IoT • BLE Mesh • Networking">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://4bhuvan.github.io/bhuvanpr.github.io/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 
-:root{
-    --bg:#07090d;
-    --card:#0d1117;
-    --card2:#111720;
-    --text:#f4f7fb;
-    --muted:#9aa6b5;
-    --line:#202a36;
-    --accent:#4de1ff;
-    --accent2:#7c5cff;
+/* =========================================================
+   ROOT
+========================================================= */
+
+:root {
+    --bg: #06080c;
+    --bg-soft: #0a0e14;
+    --card: #0d1219;
+    --card-hover: #111923;
+
+    --text: #f5f7fa;
+    --muted: #98a5b5;
+    --muted-light: #c5ced9;
+
+    --line: #202a35;
+
+    --accent: #4de1ff;
+    --accent-soft: rgba(77, 225, 255, 0.08);
+
+    --success: #4dff88;
+
+    --radius: 14px;
 }
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    scroll-behavior:smooth;
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:Inter,Arial,sans-serif;
-    line-height:1.6;
+html {
+    scroll-behavior: smooth;
 }
 
-a{
-    text-decoration:none;
-    color:inherit;
+body {
+    background: var(--bg);
+    color: var(--text);
+
+    font-family: "Manrope", Arial, sans-serif;
+    font-weight: 500;
+
+    line-height: 1.7;
+
+    letter-spacing: -0.01em;
+
+    overflow-x: hidden;
 }
 
-.container{
-    width:min(1120px,90%);
-    margin:auto;
+a {
+    color: inherit;
+    text-decoration: none;
 }
 
-/* NAVBAR */
-
-nav{
-    position:fixed;
-    top:0;
-    left:0;
-    right:0;
-    z-index:1000;
-    background:rgba(7,9,13,.82);
-    backdrop-filter:blur(18px);
-    border-bottom:1px solid rgba(255,255,255,.06);
+img {
+    max-width: 100%;
+    display: block;
 }
 
-.nav-inner{
-    width:min(1120px,90%);
-    margin:auto;
-    height:72px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
 }
 
-.logo{
-    font-family:"Space Grotesk";
-    font-size:24px;
-    font-weight:700;
+/* =========================================================
+   TYPOGRAPHY
+========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.logo,
+.hero-title,
+.section-title {
+    font-family: "Sora", sans-serif;
 }
 
-.logo span{
-    color:var(--accent);
+.hero h1 {
+    font-family: "Sora", sans-serif;
+    font-weight: 800;
+
+    letter-spacing: -0.055em;
+    line-height: 0.92;
 }
 
-.nav-links{
-    display:flex;
-    gap:28px;
-    list-style:none;
+.section-title {
+    font-family: "Sora", sans-serif;
+    font-weight: 700;
+
+    letter-spacing: -0.045em;
 }
 
-.nav-links a{
-    color:var(--muted);
-    font-size:14px;
-    transition:.25s;
+.skill-card h3,
+.project h3,
+.career-card h3,
+.education-card h3 {
+    font-family: "Sora", sans-serif;
+    font-weight: 600;
+
+    letter-spacing: -0.025em;
 }
 
-.nav-links a:hover{
-    color:var(--accent);
+.hero-description,
+.about-text,
+.project p,
+.skill-card p,
+.career-card p,
+.contact-description {
+    font-family: "Manrope", sans-serif;
+    font-weight: 500;
 }
 
-/* HERO */
+/* =========================================================
+   TECHNICAL FONT
+========================================================= */
 
-.hero{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    padding:130px 0 90px;
-    position:relative;
-    overflow:hidden;
+.section-label,
+.project-number,
+.skill-number,
+.tags span {
+    font-family: "IBM Plex Mono", monospace;
 }
 
-.hero::before{
-    content:"";
-    position:absolute;
-    width:500px;
-    height:500px;
-    background:var(--accent);
-    opacity:.07;
-    filter:blur(120px);
-    right:-150px;
-    top:100px;
-    border-radius:50%;
+.section-label {
+    font-weight: 600;
+    letter-spacing: 0.12em;
 }
 
-.badge{
-    display:inline-flex;
-    align-items:center;
-    gap:9px;
-    border:1px solid var(--line);
-    padding:8px 14px;
-    border-radius:30px;
-    color:#b7c2d0;
-    font-size:13px;
-    margin-bottom:25px;
+.project-number,
+.skill-number {
+    font-weight: 500;
+    letter-spacing: 0.08em;
 }
 
-.badge-dot{
-    width:7px;
-    height:7px;
-    background:#4dff88;
-    border-radius:50%;
-    box-shadow:0 0 12px #4dff88;
+.tags span {
+    font-weight: 400;
+    letter-spacing: 0.01em;
 }
 
-.hero h1{
-    font-family:"Space Grotesk";
-    font-size:clamp(58px,8vw,100px);
-    line-height:.95;
-    letter-spacing:-5px;
-    max-width:900px;
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+nav {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    z-index: 1000;
+
+    background: rgba(6, 8, 12, 0.82);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.06);
 }
 
-.hero h1 span{
-    color:var(--accent);
+.nav-inner {
+    width: min(1120px, 90%);
+
+    height: 72px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
 }
 
-.hero-title{
-    font-size:23px;
-    color:#d4dbe5;
-    margin-top:25px;
+.logo {
+    font-family: "Sora", sans-serif;
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    letter-spacing: -0.04em;
 }
 
-.hero-description{
-    color:var(--muted);
-    font-size:17px;
-    max-width:700px;
-    margin-top:18px;
+.logo span {
+    color: var(--accent);
 }
 
-.buttons{
-    display:flex;
-    gap:13px;
-    flex-wrap:wrap;
-    margin-top:35px;
+.nav-links {
+    display: flex;
+
+    gap: 28px;
+
+    list-style: none;
 }
 
-.btn{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    padding:13px 21px;
-    border-radius:9px;
-    border:1px solid var(--line);
-    font-size:14px;
-    font-weight:600;
-    transition:.25s;
+.nav-links a {
+    font-family: "Manrope", sans-serif;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: 0.25s;
 }
 
-.btn-primary{
-    background:var(--accent);
-    color:#061015;
-    border-color:var(--accent);
+.nav-links a:hover {
+    color: var(--accent);
 }
 
-.btn:hover{
-    transform:translateY(-3px);
-    border-color:var(--accent);
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 130px 0 90px;
 }
 
-/* STATS */
+.hero::before {
+    content: "";
 
-.stats{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    border-top:1px solid var(--line);
-    border-bottom:1px solid var(--line);
+    position: absolute;
+
+    width: 520px;
+    height: 520px;
+
+    right: -160px;
+    top: 80px;
+
+    border-radius: 50%;
+
+    background: var(--accent);
+
+    opacity: 0.065;
+
+    filter: blur(120px);
 }
 
-.stat{
-    padding:28px 20px;
-    border-right:1px solid var(--line);
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 400px;
+    height: 400px;
+
+    left: -200px;
+    bottom: -180px;
+
+    border-radius: 50%;
+
+    background: #7c5cff;
+
+    opacity: 0.035;
+
+    filter: blur(120px);
 }
 
-.stat:last-child{
-    border-right:0;
+.hero-content {
+    position: relative;
+
+    z-index: 1;
 }
 
-.stat strong{
-    display:block;
-    font-family:"Space Grotesk";
-    font-size:25px;
+.availability {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 8px 14px;
+
+    border: 1px solid var(--line);
+
+    border-radius: 30px;
+
+    color: #b8c2cf;
+
+    font-size: 12px;
+
+    margin-bottom: 27px;
 }
 
-.stat span{
-    color:var(--muted);
-    font-size:12px;
+.availability-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: var(--success);
+
+    box-shadow: 0 0 12px var(--success);
 }
 
-/* SECTIONS */
-
-section{
-    padding:110px 0;
-    border-bottom:1px solid var(--line);
+.hero h1 {
+    font-size: clamp(60px, 8vw, 108px);
 }
 
-.section-label{
-    color:var(--accent);
-    font-size:11px;
-    font-weight:700;
-    letter-spacing:2px;
-    margin-bottom:16px;
+.hero h1 span {
+    color: var(--accent);
 }
 
-.section-title{
-    font-family:"Space Grotesk";
-    font-size:clamp(40px,5vw,62px);
-    letter-spacing:-2px;
-    margin-bottom:45px;
+.hero-title {
+    font-size: 23px;
+
+    color: #d6dde6;
+
+    margin-top: 28px;
+
+    font-weight: 500;
 }
 
-/* ABOUT */
+.hero-description {
+    max-width: 720px;
 
-.about-grid{
-    display:grid;
-    grid-template-columns:1fr 1.2fr;
-    gap:80px;
+    color: var(--muted);
+
+    font-size: 16px;
+
+    margin-top: 17px;
 }
 
-.about-left h3{
-    font-family:"Space Grotesk";
-    font-size:30px;
-    line-height:1.15;
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.buttons {
+    display: flex;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+
+    margin-top: 34px;
 }
 
-.about-text{
-    color:var(--muted);
-    font-size:16px;
+.btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 13px 21px;
+
+    border: 1px solid var(--line);
+
+    border-radius: 9px;
+
+    font-family: "Manrope", sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    transition: 0.25s;
 }
 
-.about-text p{
-    margin-bottom:20px;
+.btn:hover {
+    transform: translateY(-3px);
+
+    border-color: var(--accent);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
 }
 
-/* SKILLS */
+.btn-primary {
+    background: var(--accent);
 
-.skill-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:13px;
+    color: #041016;
+
+    border-color: var(--accent);
 }
 
-.skill-card{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:12px;
-    padding:24px;
-    transition:.25s;
+/* =========================================================
+   STATS
+========================================================= */
+
+.stats {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    border-top: 1px solid var(--line);
+
+    border-bottom: 1px solid var(--line);
 }
 
-.skill-card:hover{
-    transform:translateY(-4px);
-    border-color:#34475b;
+.stat {
+    padding: 28px 20px;
+
+    border-right: 1px solid var(--line);
 }
 
-.skill-icon{
-    color:var(--accent);
-    font-size:12px;
-    font-weight:700;
-    margin-bottom:18px;
+.stat:last-child {
+    border-right: none;
 }
 
-.skill-card h3{
-    font-family:"Space Grotesk";
-    font-size:18px;
-    margin-bottom:7px;
+.stat strong {
+    display: block;
+
+    font-family: "Sora", sans-serif;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    letter-spacing: -0.03em;
 }
 
-.skill-card p{
-    color:var(--muted);
-    font-size:13px;
+.stat span {
+    color: var(--muted);
+
+    font-size: 11px;
 }
 
-/* PROJECTS */
+/* =========================================================
+   SECTIONS
+========================================================= */
 
-.projects{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:16px;
+section {
+    padding: 110px 0;
+
+    border-bottom: 1px solid var(--line);
 }
 
-.project{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:14px;
-    padding:30px;
-    transition:.3s;
+.section-label {
+    color: var(--accent);
+
+    font-size: 10px;
+
+    margin-bottom: 16px;
 }
 
-.project:first-child{
-    grid-column:span 2;
+.section-title {
+    font-size: clamp(40px, 5vw, 62px);
+
+    margin-bottom: 45px;
+}
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1.2fr;
+
+    gap: 80px;
+}
+
+.about-left h3 {
+    font-family: "Sora", sans-serif;
+
+    font-size: 30px;
+
+    font-weight: 600;
+
+    line-height: 1.2;
+}
+
+.about-text {
+    color: var(--muted);
+
+    font-size: 15px;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+}
+
+/* =========================================================
+   SKILLS
+========================================================= */
+
+.skill-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 13px;
+}
+
+.skill-card {
+    background: var(--card);
+
+    border: 1px solid var(--line);
+
+    border-radius: var(--radius);
+
+    padding: 24px;
+
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+
+    background: var(--card-hover);
+
+    border-color: #3b5164;
+}
+
+.skill-number {
+    color: var(--accent);
+
+    font-size: 10px;
+
+    margin-bottom: 17px;
+}
+
+.skill-card h3 {
+    font-size: 18px;
+
+    margin-bottom: 7px;
+}
+
+.skill-card p {
+    color: var(--muted);
+
+    font-size: 12.5px;
+}
+
+/* =========================================================
+   PROJECTS
+========================================================= */
+
+.projects {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 16px;
+}
+
+.project {
+    background: var(--card);
+
+    border: 1px solid var(--line);
+
+    border-radius: var(--radius);
+
+    padding: 30px;
+
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+
+    background: var(--card-hover);
+
+    border-color: #3b5164;
+}
+
+.project.featured {
+    grid-column: span 2;
+
     background:
-        linear-gradient(120deg,rgba(77,225,255,.07),transparent 45%),
+        linear-gradient(
+            120deg,
+            rgba(77,225,255,0.07),
+            transparent 50%
+        ),
         var(--card);
 }
 
-.project:hover{
-    transform:translateY(-5px);
-    border-color:#385064;
+.project-number {
+    color: var(--accent);
+
+    font-size: 10px;
+
+    margin-bottom: 24px;
 }
 
-.project-number{
-    color:var(--accent);
-    font-size:11px;
-    letter-spacing:2px;
-    font-weight:700;
-    margin-bottom:25px;
+.project h3 {
+    font-size: 25px;
+
+    margin-bottom: 13px;
 }
 
-.project h3{
-    font-family:"Space Grotesk";
-    font-size:26px;
-    margin-bottom:13px;
+.project p {
+    color: var(--muted);
+
+    font-size: 13.5px;
+
+    max-width: 850px;
 }
 
-.project p{
-    color:var(--muted);
-    font-size:14px;
-    max-width:850px;
+.tags {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    margin-top: 22px;
 }
 
-.tags{
-    display:flex;
-    flex-wrap:wrap;
-    gap:7px;
-    margin-top:22px;
+.tags span {
+    border: 1px solid #293541;
+
+    background: #0a0f15;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    color: #aeb9c7;
+
+    font-size: 10px;
 }
 
-.tags span{
-    border:1px solid #293541;
-    background:#0b1016;
-    padding:5px 10px;
-    border-radius:20px;
-    color:#aeb9c7;
-    font-size:11px;
+.project-actions {
+    margin-top: 22px;
+
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
 }
 
-/* EDUCATION */
+.project-link {
+    padding: 8px 13px;
 
-.education-card{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:14px;
-    padding:32px;
-    max-width:800px;
+    border: 1px solid var(--line);
+
+    border-radius: 7px;
+
+    color: #c7d1dc;
+
+    font-family: "Manrope", sans-serif;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    transition: 0.25s;
 }
 
-.education-card h3{
-    font-family:"Space Grotesk";
-    font-size:25px;
+.project-link:hover {
+    color: var(--accent);
+
+    border-color: var(--accent);
 }
 
-.education-card .college{
-    color:#c6d0dc;
-    margin-top:7px;
+/* =========================================================
+   CAREER
+========================================================= */
+
+.career {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 16px;
 }
 
-.education-card .details{
-    color:var(--muted);
-    font-size:14px;
-    margin-top:8px;
+.career-card {
+    background: var(--card);
+
+    border: 1px solid var(--line);
+
+    border-radius: var(--radius);
+
+    padding: 30px;
+
+    transition: 0.3s;
 }
 
-/* CAREER */
+.career-card:hover {
+    transform: translateY(-4px);
 
-.career{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:16px;
+    border-color: #344b5e;
 }
 
-.career-card{
-    padding:30px;
-    border:1px solid var(--line);
-    background:var(--card);
-    border-radius:14px;
+.career-card h3 {
+    font-size: 21px;
+
+    margin-bottom: 10px;
 }
 
-.career-card h3{
-    font-family:"Space Grotesk";
-    font-size:22px;
-    margin-bottom:10px;
+.career-card p {
+    color: var(--muted);
+
+    font-size: 13px;
 }
 
-.career-card p{
-    color:var(--muted);
-    font-size:14px;
+/* =========================================================
+   EDUCATION
+========================================================= */
+
+.education-card {
+    max-width: 800px;
+
+    background: var(--card);
+
+    border: 1px solid var(--line);
+
+    border-radius: var(--radius);
+
+    padding: 32px;
 }
 
-/* CONTACT */
-
-.contact{
-    text-align:center;
-    padding:130px 0;
+.education-card h3 {
+    font-size: 24px;
 }
 
-.contact .section-title{
-    margin-bottom:15px;
+.college {
+    color: #c6d0dc;
+
+    margin-top: 7px;
+
+    font-size: 14px;
 }
 
-.contact-description{
-    color:var(--muted);
-    max-width:560px;
-    margin:0 auto 30px;
+.education-details {
+    color: var(--muted);
+
+    font-size: 13px;
+
+    margin-top: 8px;
 }
 
-.contact-links{
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:12px;
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact {
+    text-align: center;
+
+    padding: 130px 0;
 }
 
-footer{
-    padding:30px 0;
-    text-align:center;
-    color:#596574;
-    font-size:12px;
+.contact .section-title {
+    margin-bottom: 15px;
 }
 
-/* MOBILE */
+.contact-description {
+    max-width: 600px;
 
-@media(max-width:800px){
+    margin: 0 auto 30px;
 
-    .nav-links{
-        display:none;
+    color: var(--muted);
+
+    font-size: 15px;
+}
+
+.contact-links {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    padding: 30px 0;
+
+    text-align: center;
+
+    color: #596574;
+
+    font-family: "IBM Plex Mono", monospace;
+
+    font-size: 10px;
+}
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+.fade-up {
+    opacity: 0;
+
+    transform: translateY(25px);
+
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.delay-1 {
+    animation-delay: 0.12s;
+}
+
+.delay-2 {
+    animation-delay: 0.24s;
+}
+
+.delay-3 {
+    animation-delay: 0.36s;
+}
+
+@keyframes fadeUp {
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
     }
 
-    .hero h1{
-        font-size:58px;
-        letter-spacing:-3px;
-    }
-
-    .stats{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .stat:nth-child(2){
-        border-right:0;
-    }
-
-    .about-grid{
-        grid-template-columns:1fr;
-        gap:35px;
-    }
-
-    .skill-grid{
-        grid-template-columns:1fr 1fr;
-    }
-
-    .projects{
-        grid-template-columns:1fr;
-    }
-
-    .project:first-child{
-        grid-column:auto;
-    }
-
-    .career{
-        grid-template-columns:1fr;
-    }
 }
 
-@media(max-width:520px){
+/* =========================================================
+   MOBILE
+========================================================= */
 
-    .hero{
-        padding-top:110px;
+@media (max-width: 800px) {
+
+    .nav-links {
+        display: none;
     }
 
-    .hero h1{
-        font-size:48px;
+    .hero h1 {
+        font-size: 58px;
+
+        letter-spacing: -0.045em;
     }
 
-    .hero-title{
-        font-size:19px;
+    .hero-title {
+        font-size: 20px;
     }
 
-    .skill-grid{
-        grid-template-columns:1fr;
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .stats{
-        grid-template-columns:1fr 1fr;
+    .stat:nth-child(2) {
+        border-right: none;
     }
 
-    .stat{
-        padding:20px 12px;
+    .about-grid {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
     }
+
+    .skill-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .project.featured {
+        grid-column: auto;
+    }
+
+    .career {
+        grid-template-columns: 1fr;
+    }
+
 }
+
+@media (max-width: 520px) {
+
+    .container {
+        width: 88%;
+    }
+
+    .hero {
+        padding-top: 110px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-title {
+        font-size: 18px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .skill-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stat {
+        padding: 20px 12px;
+    }
+
+    .stat strong {
+        font-size: 21px;
+    }
+
+    section {
+        padding: 80px 0;
+    }
+
+    .section-title {
+        font-size: 40px;
+    }
+
+    .project {
+        padding: 24px;
+    }
+
+    .project h3 {
+        font-size: 22px;
+    }
+
+}
+
 </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
 
 <nav>
+
 <div class="nav-inner">
 
-<a href="#home" class="logo">Bhuvan<span>.</span></a>
+<a href="#home" class="logo">
+Bhuvan<span>.</span>
+</a>
 
 <ul class="nav-links">
-<li><a href="#about">About</a></li>
-<li><a href="#skills">Skills</a></li>
-<li><a href="#projects">Projects</a></li>
-<li><a href="#education">Education</a></li>
-<li><a href="#contact">Contact</a></li>
+
+<li>
+<a href="#about">About</a>
+</li>
+
+<li>
+<a href="#skills">Skills</a>
+</li>
+
+<li>
+<a href="#projects">Projects</a>
+</li>
+
+<li>
+<a href="#education">Education</a>
+</li>
+
+<li>
+<a href="#contact">Contact</a>
+</li>
+
 </ul>
 
 </div>
+
 </nav>
 
 
-<!-- HERO -->
+<!-- =====================================================
+     HERO
+===================================================== -->
 
 <header class="hero" id="home">
-<div class="container">
 
-<div class="badge">
-<span class="badge-dot"></span>
+<div class="container hero-content">
+
+<div class="availability fade-up">
+
+<span class="availability-dot"></span>
+
 Open to professional opportunities
+
 </div>
 
-<h1>
+
+<h1 class="fade-up delay-1">
+
 Bhuvan <span>PR</span>
+
 </h1>
 
-<div class="hero-title">
+
+<div class="hero-title fade-up delay-2">
+
 Electronics & Communication Engineer
+
 </div>
 
-<p class="hero-description">
-Engineer focused on building practical solutions across
-Python, Embedded Systems, IoT, BLE Mesh, Networking and
-modern software technologies.
+
+<p class="hero-description fade-up delay-2">
+
+Focused on building practical solutions across
+<strong>Python, Embedded Systems, IoT, BLE Mesh,
+Networking</strong> and modern software technologies.
+
 </p>
 
-<div class="buttons">
 
-<a href="#projects" class="btn btn-primary">
+<div class="buttons fade-up delay-3">
+
+<a
+href="#projects"
+class="btn btn-primary">
+
 View My Work
+
 </a>
 
-<a href="#contact" class="btn">
-Contact Me
-</a>
 
-<a href="https://github.com/4bhuvan"
-target="_blank"
+<a
+href="#contact"
 class="btn">
+
+Contact Me
+
+</a>
+
+
+<a
+href="https://github.com/4bhuvan"
+target="_blank"
+rel="noopener noreferrer"
+class="btn">
+
 GitHub ↗
+
 </a>
 
 </div>
 
 </div>
+
 </header>
 
 
-<!-- QUICK PROFILE -->
+<!-- =====================================================
+     PROFILE STATS
+===================================================== -->
 
 <div class="container">
 
 <div class="stats">
 
 <div class="stat">
+
 <strong>ECE</strong>
-<span>Engineering Background</span>
+
+<span>
+Engineering Background
+</span>
+
 </div>
 
-<div class="stat">
-<strong>IoT</strong>
-<span>Embedded & Connected Systems</span>
-</div>
 
 <div class="stat">
-<strong>BLE</strong>
-<span>Mesh & Wireless Technology</span>
-</div>
 
-<div class="stat">
 <strong>Python</strong>
-<span>Programming & Automation</span>
+
+<span>
+Programming & Automation
+</span>
+
+</div>
+
+
+<div class="stat">
+
+<strong>IoT</strong>
+
+<span>
+Connected Systems
+</span>
+
+</div>
+
+
+<div class="stat">
+
+<strong>BLE</strong>
+
+<span>
+Wireless Technology
+</span>
+
 </div>
 
 </div>
@@ -624,46 +1139,69 @@ GitHub ↗
 </div>
 
 
-<!-- ABOUT -->
+<!-- =====================================================
+     ABOUT
+===================================================== -->
 
 <section id="about">
+
 <div class="container">
 
 <div class="section-label">
+
 01 / ABOUT
+
 </div>
 
+
 <h2 class="section-title">
+
 Engineer. Learner. Builder.
+
 </h2>
+
 
 <div class="about-grid">
 
+
 <div class="about-left">
+
 <h3>
-Turning technical knowledge<br>
+
+Turning technical knowledge
 into practical solutions.
+
 </h3>
+
 </div>
+
 
 <div class="about-text">
 
 <p>
-I'm Bhuvan PR, an Electronics & Communication Engineering
-graduate from Chennai with a strong interest in technology,
-software and connected systems.
+
+I'm Bhuvan PR, an Electronics & Communication
+Engineering graduate from Chennai with a strong
+interest in technology, software and connected systems.
+
 </p>
 
+
 <p>
+
 My technical interests include Python development,
 Embedded Systems, IoT, BLE Mesh, networking, Linux,
 databases and cloud fundamentals.
+
 </p>
 
+
 <p>
+
 I enjoy learning new technologies, working on practical
 projects and continuously improving my technical skills
 to build a strong career in the technology industry.
+
 </p>
 
 </div>
@@ -671,138 +1209,303 @@ to build a strong career in the technology industry.
 </div>
 
 </div>
+
 </section>
 
 
-<!-- SKILLS -->
+<!-- =====================================================
+     SKILLS
+===================================================== -->
 
 <section id="skills">
+
 <div class="container">
 
 <div class="section-label">
+
 02 / TECHNICAL SKILLS
+
 </div>
 
+
 <h2 class="section-title">
+
 What I work with.
+
 </h2>
+
 
 <div class="skill-grid">
 
-<div class="skill-card">
-<div class="skill-icon">01</div>
-<h3>Python</h3>
-<p>Programming, scripting, automation and application development.</p>
-</div>
 
 <div class="skill-card">
-<div class="skill-icon">02</div>
-<h3>Web Technologies</h3>
-<p>HTML, CSS and JavaScript for responsive web development.</p>
+
+<div class="skill-number">
+01
 </div>
+
+<h3>
+Python
+</h3>
+
+<p>
+Programming, scripting, automation and application development.
+</p>
+
+</div>
+
 
 <div class="skill-card">
-<div class="skill-icon">03</div>
-<h3>Embedded Systems</h3>
-<p>Microcontrollers, sensors and connected embedded devices.</p>
+
+<div class="skill-number">
+02
 </div>
+
+<h3>
+Web Technologies
+</h3>
+
+<p>
+HTML, CSS and JavaScript for responsive web development.
+</p>
+
+</div>
+
 
 <div class="skill-card">
-<div class="skill-icon">04</div>
-<h3>IoT</h3>
-<p>Connected devices, sensor systems and IoT concepts.</p>
+
+<div class="skill-number">
+03
 </div>
+
+<h3>
+SQL
+</h3>
+
+<p>
+Database queries, relational data and data management.
+</p>
+
+</div>
+
 
 <div class="skill-card">
-<div class="skill-icon">05</div>
-<h3>BLE / BLE Mesh</h3>
-<p>Bluetooth Low Energy and mesh-based communication systems.</p>
+
+<div class="skill-number">
+04
 </div>
+
+<h3>
+Embedded Systems
+</h3>
+
+<p>
+Microcontrollers, sensors and connected embedded devices.
+</p>
+
+</div>
+
 
 <div class="skill-card">
-<div class="skill-icon">06</div>
-<h3>Zephyr RTOS</h3>
-<p>Real-time embedded development and RTOS fundamentals.</p>
+
+<div class="skill-number">
+05
 </div>
+
+<h3>
+IoT
+</h3>
+
+<p>
+Connected devices, sensor systems and IoT concepts.
+</p>
+
+</div>
+
 
 <div class="skill-card">
-<div class="skill-icon">07</div>
-<h3>Networking</h3>
-<p>OSI, TCP/IP, DNS, DHCP, IP addressing and subnetting.</p>
+
+<div class="skill-number">
+06
 </div>
+
+<h3>
+BLE / BLE Mesh
+</h3>
+
+<p>
+Bluetooth Low Energy and mesh-based communication systems.
+</p>
+
+</div>
+
 
 <div class="skill-card">
-<div class="skill-icon">08</div>
-<h3>SQL</h3>
-<p>Relational databases, queries and data management.</p>
+
+<div class="skill-number">
+07
 </div>
+
+<h3>
+Zephyr RTOS
+</h3>
+
+<p>
+Real-time embedded development and RTOS fundamentals.
+</p>
+
+</div>
+
 
 <div class="skill-card">
-<div class="skill-icon">09</div>
-<h3>Linux</h3>
-<p>Command-line usage, system fundamentals and troubleshooting.</p>
+
+<div class="skill-number">
+08
 </div>
+
+<h3>
+Networking
+</h3>
+
+<p>
+OSI, TCP/IP, DNS, DHCP, IP addressing and subnetting.
+</p>
+
+</div>
+
 
 <div class="skill-card">
-<div class="skill-icon">10</div>
-<h3>Cloud Fundamentals</h3>
-<p>AWS and Azure fundamentals with cloud concepts.</p>
+
+<div class="skill-number">
+09
 </div>
+
+<h3>
+Linux
+</h3>
+
+<p>
+Command-line usage, system fundamentals and troubleshooting.
+</p>
+
+</div>
+
 
 <div class="skill-card">
-<div class="skill-icon">11</div>
-<h3>Git & GitHub</h3>
-<p>Version control, repositories and collaborative workflows.</p>
+
+<div class="skill-number">
+10
 </div>
+
+<h3>
+Cloud Fundamentals
+</h3>
+
+<p>
+AWS and Azure fundamentals with core cloud concepts.
+</p>
+
+</div>
+
 
 <div class="skill-card">
-<div class="skill-icon">12</div>
-<h3>Data Visualization</h3>
-<p>Power BI and Tableau dashboard fundamentals.</p>
+
+<div class="skill-number">
+11
 </div>
+
+<h3>
+Git & GitHub
+</h3>
+
+<p>
+Version control, repositories and collaborative workflows.
+</p>
+
+</div>
+
+
+<div class="skill-card">
+
+<div class="skill-number">
+12
+</div>
+
+<h3>
+Power BI & Tableau
+</h3>
+
+<p>
+Dashboard creation and data visualization fundamentals.
+</p>
 
 </div>
 
 </div>
+
+</div>
+
 </section>
 
 
-<!-- PROJECTS -->
+<!-- =====================================================
+     PROJECTS
+===================================================== -->
 
 <section id="projects">
+
 <div class="container">
 
 <div class="section-label">
+
 03 / PROJECTS
+
 </div>
 
+
 <h2 class="section-title">
-Featured Projects.
+
+Featured Work.
+
 </h2>
+
 
 <div class="projects">
 
 
-<div class="project">
+<!-- PROJECT 01 -->
+
+<div class="project featured">
 
 <div class="project-number">
-PROJECT / 01
+
+PROJECT / 01 · FEATURED
+
 </div>
 
+
 <h3>
+
 BLE Mesh-Based Patient Monitoring System
+
 </h3>
 
+
 <p>
-A wearable patient monitoring system designed using
-nRF52840-based wearable boards, MAX30102 for heart-rate
-and SpO₂ monitoring, and LIS3DHTR for motion sensing.
-Three wearable boards communicate through BLE Mesh,
-with monitoring data transferred to a mobile application.
+
+A wearable patient monitoring system using nRF52840-based
+wearable boards, MAX30102 for heart-rate and SpO₂ monitoring,
+and LIS3DHTR for motion sensing. Three wearable boards
+communicate through BLE Mesh and transfer monitoring data
+to a mobile application.
+
 </p>
 
+
 <div class="tags">
+
 <span>Embedded Systems</span>
+<span>Embedded C</span>
 <span>BLE Mesh</span>
 <span>Zephyr RTOS</span>
 <span>nRF Connect SDK</span>
@@ -810,188 +1513,470 @@ with monitoring data transferred to a mobile application.
 <span>MAX30102</span>
 <span>LIS3DHTR</span>
 <span>IoT</span>
-</div>
 
 </div>
 
+</div>
+
+
+<!-- PROJECT 02 -->
 
 <div class="project">
 
 <div class="project-number">
+
 PROJECT / 02
+
 </div>
 
+
 <h3>
-Striver's Bot
+
+Professional Portfolio Website
+
 </h3>
 
+
 <p>
-A robotics project focused on practical automation,
-control logic and hardware integration.
+
+A responsive professional portfolio website designed
+to showcase technical skills, projects, education and
+professional profile. Built and deployed using GitHub Pages.
+
 </p>
 
+
 <div class="tags">
-<span>Robotics</span>
-<span>Embedded Systems</span>
-<span>Automation</span>
-</div>
+
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>GitHub</span>
+<span>GitHub Pages</span>
+<span>Responsive Design</span>
 
 </div>
 
+
+<div class="project-actions">
+
+<a
+href="https://4bhuvan.github.io/bhuvanpr.github.io/"
+target="_blank"
+rel="noopener noreferrer"
+class="project-link">
+
+Live Website ↗
+
+</a>
+
+
+<a
+href="https://github.com/4bhuvan/bhuvanpr.github.io"
+target="_blank"
+rel="noopener noreferrer"
+class="project-link">
+
+Source Code ↗
+
+</a>
+
+</div>
+
+</div>
+
+
+<!-- PROJECT 03 -->
 
 <div class="project">
 
 <div class="project-number">
+
 PROJECT / 03
+
 </div>
 
+
 <h3>
-Collision Control Robot
+
+Striver's Bot
+
 </h3>
 
+
 <p>
+
+A Python-based placement preparation bot designed
+to help students prepare for technical placements by
+providing useful study resources and notes in an
+accessible way.
+
+</p>
+
+
+<div class="tags">
+
+<span>Python</span>
+<span>Automation</span>
+<span>Bot Development</span>
+<span>Placement Preparation</span>
+
+</div>
+
+</div>
+
+
+<!-- PROJECT 04 -->
+
+<div class="project">
+
+<div class="project-number">
+
+PROJECT / 04
+
+</div>
+
+
+<h3>
+
+Collision Control Robot
+
+</h3>
+
+
+<p>
+
 A sensor-based robotic system designed to detect
 obstacles and respond through automated movement control.
+
 </p>
 
+
 <div class="tags">
+
 <span>Robotics</span>
 <span>Sensors</span>
 <span>Automation</span>
-</div>
 
 </div>
 
 </div>
 
+
 </div>
+
+</div>
+
 </section>
 
 
-<!-- CAREER -->
+<!-- =====================================================
+     CAREER
+===================================================== -->
 
 <section>
+
 <div class="container">
 
 <div class="section-label">
+
 04 / CAREER DIRECTION
+
 </div>
 
+
 <h2 class="section-title">
+
 Where I'm heading.
+
 </h2>
+
 
 <div class="career">
 
-<div class="career-card">
-<h3>Technology & Engineering</h3>
-<p>
-Interested in opportunities involving software,
-Python, embedded systems, IoT, networking, technical
-support and engineering operations.
-</p>
-</div>
 
 <div class="career-card">
-<h3>Continuous Learning</h3>
+
+<h3>
+
+Software & Python
+
+</h3>
+
 <p>
-Currently strengthening my knowledge in software
-development, networking, Linux, cloud technologies,
-databases and modern technology tools.
+
+Interested in Python development, automation,
+web technologies, SQL and software engineering
+opportunities.
+
 </p>
+
 </div>
+
+
+<div class="career-card">
+
+<h3>
+
+Embedded & IoT
+
+</h3>
+
+<p>
+
+Interested in embedded systems, IoT, BLE Mesh,
+connected devices and real-world engineering applications.
+
+</p>
+
+</div>
+
+
+<div class="career-card">
+
+<h3>
+
+Networking & Technical Support
+
+</h3>
+
+<p>
+
+Interested in networking, Linux, NOC operations,
+technical support and infrastructure-related
+technology roles.
+
+</p>
+
+</div>
+
+
+<div class="career-card">
+
+<h3>
+
+Continuous Learning
+
+</h3>
+
+<p>
+
+Continuously strengthening my knowledge in software,
+networking, cloud technologies, databases and modern tools.
+
+</p>
 
 </div>
 
 </div>
+
+</div>
+
 </section>
 
 
-<!-- EDUCATION -->
+<!-- =====================================================
+     EDUCATION
+===================================================== -->
 
 <section id="education">
+
 <div class="container">
 
 <div class="section-label">
+
 05 / EDUCATION
+
 </div>
 
+
 <h2 class="section-title">
+
 Education.
+
 </h2>
+
 
 <div class="education-card">
 
 <h3>
+
 B.E. Electronics & Communication Engineering
+
 </h3>
 
+
 <div class="college">
+
 Vel Tech Multi Tech Engineering College, Chennai
+
 </div>
 
-<div class="details">
+
+<div class="education-details">
+
 CGPA: 7.5
-</div>
 
 </div>
 
 </div>
+
+</div>
+
 </section>
 
 
-<!-- CONTACT -->
+<!-- =====================================================
+     PROFESSIONAL DEVELOPMENT
+===================================================== -->
 
-<section id="contact" class="contact">
+<section>
+
 <div class="container">
 
 <div class="section-label">
-06 / CONTACT
+
+06 / PROFESSIONAL DEVELOPMENT
+
 </div>
 
+
 <h2 class="section-title">
-Let's connect.
+
+Learning & Development.
+
 </h2>
 
-<p class="contact-description">
-I'm open to job opportunities, technical roles,
-collaborations and projects. Feel free to reach out.
+
+<div class="career">
+
+
+<div class="career-card">
+
+<h3>
+
+Technical Learning
+
+</h3>
+
+<p>
+
+Continuously developing skills in Python, networking,
+Linux, cloud fundamentals, databases and software technologies.
+
 </p>
 
+</div>
+
+
+<div class="career-card">
+
+<h3>
+
+Hands-On Projects
+
+</h3>
+
+<p>
+
+Applying technical concepts through embedded, IoT,
+robotics, Python and web development projects.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<div class="section-label">
+
+07 / CONTACT
+
+</div>
+
+
+<h2 class="section-title">
+
+Let's connect.
+
+</h2>
+
+
+<p class="contact-description">
+
+I'm open to professional opportunities, technical roles,
+collaborations and interesting projects.
+
+</p>
+
+
 <div class="contact-links">
+
 
 <a
 href="mailto:bhuvanrajavel@gmail.com"
 class="btn btn-primary">
+
 Email Me
+
 </a>
+
 
 <a
 href="https://www.linkedin.com/in/bhuvanpr/"
 target="_blank"
+rel="noopener noreferrer"
 class="btn">
+
 LinkedIn ↗
+
 </a>
+
 
 <a
 href="https://github.com/4bhuvan"
 target="_blank"
+rel="noopener noreferrer"
 class="btn">
+
 GitHub ↗
+
 </a>
 
 </div>
 
 </div>
+
 </section>
 
 
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
 <footer>
+
 <div class="container">
+
 © 2026 Bhuvan PR · Electronics & Communication Engineer
+
 </div>
+
 </footer>
+
 
 </body>
 </html>
-```
